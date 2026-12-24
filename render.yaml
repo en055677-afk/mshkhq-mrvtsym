@@ -1,0 +1,14 @@
+# Render Blueprint — משחק מרוצים מקוון (אתר סטטי)
+# הקבצים כאן כבר בנויים (index.html + assets), אז אין מה לבנות בשרת.
+# המשחק מתחבר מתוך הדפדפן לשרת החדר הקיים:
+#   wss://onelobby-server.onrender.com/ws
+services:
+  - type: web
+    name: mshkhq-mrvtsym
+    runtime: static
+    buildCommand: echo "prebuilt static game - nothing to build"
+    staticPublishPath: .
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
