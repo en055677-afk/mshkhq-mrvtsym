@@ -2,7 +2,7 @@
 //
 // The game itself is always online: everyone — installed app, phone
 // browser, or desktop — connects to the same lobby server and plays in
-// the same room. This worker only caches the static app shell (HTML,
+// the same two rooms. This worker only caches the static app shell (HTML,
 // hashed JS/CSS, icons) so the app opens instantly and full-screen;
 // it never touches the lobby WebSocket or any game traffic, and the
 // page itself is network-first so a new version is picked up at once
