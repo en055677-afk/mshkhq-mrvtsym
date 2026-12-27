@@ -7,7 +7,7 @@
 // it never touches the lobby WebSocket or any game traffic, and the
 // page itself is network-first so a new version is picked up at once
 // whenever there is a connection.
-const CACHE = "mshkhq-mrvtsym-v2";
+const CACHE = "mshkhq-mrvtsym-v3";
 const SHELL = [
   "./",
   "./index.html",

@@ -5,9 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
     <meta name="color-scheme" content="dark" />
     <meta name="theme-color" content="#0b1026" />
-    <meta name="description" content="משחק מרוצים מקוון — בוחרים אחד משני חדרים: חדר פנוי אתה המארח, חדר תפוס אתה אורח. מהטלפון או מהמחשב." />
-    <!-- Installable Android/tablet app (PWA): same two online rooms and lobby
-         server as the website, just full-screen with touch controls. -->
+    <meta name="description" content="משחק מרוצים מקוון — עשרה חדרים, מרוץ נגד חברים ובוטים. מהטלפון, מהטאבלט או מהמחשב, או באפליקציית האנדרואיד האמיתית." />
+    <!-- Real Android app (APK, source in android-app/) plus the
+         home-screen version: same online rooms and lobby server as
+         the website, just full-screen with touch controls. -->
     <link rel="manifest" href="./manifest.webmanifest" />
     <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
     <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
@@ -27,7 +28,9 @@
           var touch =
             window.matchMedia("(any-pointer: coarse)").matches ||
             navigator.maxTouchPoints > 0;
+          // Inside the real Android app there is nothing to install.
           if (!touch || window.self !== window.top) return;
+          if (navigator.userAgent.indexOf("MrvtsymAndroidApp") !== -1) return;
           window.addEventListener("beforeinstallprompt", function (e) {
             e.preventDefault();
             window.__mrvtsymInstallPrompt = e;
@@ -38,7 +41,7 @@
       })();
     </script>
     
-  <link rel="stylesheet" crossorigin href="./assets/index-1t7rwfz9.css"><script type="module" crossorigin src="./assets/index-xk6w6f1j.js"></script></head>
+  <link rel="stylesheet" crossorigin href="./assets/index-1t7rwfz9.css"><script type="module" crossorigin src="./assets/index-9btzqmpz.js"></script></head>
   <body>
     <div
       data-generated-space-root=""
